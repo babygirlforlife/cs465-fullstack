@@ -1,0 +1,11 @@
+<div class="col-md-4">
+  <div class="card mb-4">
+    <img [src]="trip.image" class="card-img-top" [alt]="trip.name">
+    <div class="card-body">
+      <h5 class="card-title">{{ trip.name }}</h5>
+      <p class="card-text">{{ trip.description }}</p>
+      <p class="card-text"><strong>From ${{ trip.perPerson }} per person</strong></p>
+      <p class="card-text"><small class="text-muted">{{ trip.length }} | {{ trip.resort }}</small></p>
+    </div>
+  </div>
+</div>
